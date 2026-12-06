@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Return to your local vehicle application</title>
+  <script src="callback.js"></script>
+</head>
+<body>
+  <h1>Return to your local vehicle application</h1>
+  <p id="status">JavaScript is required to copy the authorization result safely.</p>
+  <button id="copy" type="button" hidden>Copy authorization result</button>
+  <p>Paste it into the hidden prompt in your local vehicle-integration terminal. Do not send it to chat.</p>
+  <textarea id="fallback" readonly hidden aria-label="Authorization result for local terminal"></textarea>
+</body>
+</html>
